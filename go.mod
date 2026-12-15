@@ -2,7 +2,7 @@ module github.com/ygrebnov/fs
 
 go 1.26.11
 
-require golang.org/x/sys v0.50.0
+require golang.org/x/sys v0.51.0
 
 require github.com/ygrebnov/errorc v0.7.0
 
